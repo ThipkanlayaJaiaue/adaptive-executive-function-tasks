@@ -1,4 +1,4 @@
-# **N-Bank Task**
+# **N-Back Task**
 
 ![N-Back](https://github.com/ThipkanlayaJaiaue/adaptive-executive-function-tasks/blob/main/Updating-NBack/nBack.gif)
 
