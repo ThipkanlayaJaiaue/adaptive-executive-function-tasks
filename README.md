@@ -14,7 +14,7 @@ Each folder also includes a processing script 'processXXX.py' to process collect
 
 ---
 
-📚 Detailed task configurations are described in *"Executive Function and Task Engagement in Workload and Mental Fatigue: A Multi-Domain Study Using a Novel Adaptive Paradigm" (Jaiaue et al., under review)* and its supplementary material.
+📚 Detailed task configurations are described in *"Executive Function and Task Engagement in Workload and Mental Fatigue: A Multi-Domain Study Using a Novel Adaptive Paradigm" (Jaiaue et al., 2026)* and its supplementary material.
 
 **ℹ️ Researchers interested in using these tasks prior to publication are welcome to contact the authors for further information.**
 
